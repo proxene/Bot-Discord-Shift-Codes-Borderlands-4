@@ -9,8 +9,7 @@
 <hr>
 <br/>
 
-It is with regret that I announce the permanent shutdown of the Borderlands 4 SHiFT Codes Discord bot on January 29, 2027.<br/>
-
+It is with regret that I announce the permanent shutdown of the Borderlands 4 SHiFT Codes Discord bot on January 29, 2027. After this date, the bot will go offline permanently, and all its features, including automatic SHiFT code notifications, will no longer be available. I would like to sincerely thank everyone who has used the bot, added it to their Discord server, and supported the project since its launch. It has been a real pleasure developing and sharing this project with the Borderlands community.<br/><br/>
 Thank you for your trust and support throughout this incredible journey.<br/>
 Take care, and happy looting, Vault Hunters! 💜
 
