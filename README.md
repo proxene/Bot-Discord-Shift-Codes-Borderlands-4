@@ -3,8 +3,19 @@
 <br/>
 
 [![GitHub Issues](https://img.shields.io/github/issues/proxene/Bot-Discord-Shift-Codes-Borderlands-4.svg?style=for-the-badge)](https://github.com/proxene/Bot-Discord-Shift-Codes-Borderlands-4/issues)
-![Status](https://img.shields.io/badge/status-active-brightgreen?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-Ended-red?style=for-the-badge)
 
+<br/>
+<hr>
+<br/>
+
+It is with regret that I announce the permanent shutdown of the Borderlands 4 SHiFT Codes Discord bot on January 29, 2027.<br/>
+
+Thank you for your trust and support throughout this incredible journey.<br/>
+Take care, and happy looting, Vault Hunters! 💜
+
+<br/>
+<hr>
 <br/>
 
 SHiFT Bot is a Discord bot that automatically posts **Borderlands 4 SHiFT codes** in your server.  
